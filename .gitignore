@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# security
+.env
+
+# mac
+.DS_Store
+
+# WIP (work in progeress files)
+README_wip.md
+src/api/routes/refreshDbWithAllApi.py
